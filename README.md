@@ -6,9 +6,10 @@
 
 This project converts natural-language IPL questions into executable SQL queries using a YAML semantic model. DuckDB executes validated queries and Pandas displays the results in Google Colab. SQL is the core analytics language.
 
-## System architecture
 
-![System architecture](assets/architecture.png)
+## System Architecture
+
+![System Architecture](./assets/architecture.png)
 
 ## How it works
 
